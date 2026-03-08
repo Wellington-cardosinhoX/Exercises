@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Itens de Solução/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="AsyncTask/AsyncTask.csproj" Id="3bfc95e6-edd9-43ff-8f51-a89ed533407d" />
+  <Project Path="LINQ/LINQ.csproj" />
+  <Project Path="List-Dict-HashSet/List-Dict-HashSet.csproj" />
+</Solution>
